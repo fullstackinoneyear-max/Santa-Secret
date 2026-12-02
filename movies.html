@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Best Christmas Movies and Specials: Family, Animated and Romantic Picks</title>
+  <meta name="description" content="Our list of the best Christmas movies and TV specials, from Home Alone and Elf to Klaus and Love Actually, with links to watch trailers on YouTube.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Secret Santa Generator, go to home page">
+        <span class="brand__icon" aria-hidden="true">🎁</span>
+        <span class="brand__name">Secret Santa</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="index.html">Secret Santa</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="movies.html" aria-current="page">Movies</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="ad-slot ad-slot--side" data-ad="side-left" aria-label="Advertisement" hidden></aside>
+
+    <main class="container">
+      <div class="hero">
+        <h1 class="hero__title">Christmas movies to watch this season</h1>
+        <p class="hero__text">Family classics, animated favorites, romantic comedies and a few fun debates. Tap a card to watch the trailer on YouTube.</p>
+      </div>
+
+      <section aria-labelledby="sec-classics">
+        <h2 id="sec-classics" class="section-title">Family classics</h2>
+        <ul class="media-grid">
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Home Alone"><span class="media-card__emoji" aria-hidden="true">🏠</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Home Alone</h3>
+                <p class="media-card__meta">1990</p>
+                <p class="media-card__text">Eight-year-old Kevin is left behind at Christmas and must defend his house from two burglars.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Home+Alone+1990+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Elf"><span class="media-card__emoji" aria-hidden="true">🧝</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Elf</h3>
+                <p class="media-card__meta">2003</p>
+                <p class="media-card__text">Buddy, raised by Santa&#x27;s elves, travels to New York City to find his father.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Elf+2003+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="A Christmas Story"><span class="media-card__emoji" aria-hidden="true">🎯</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">A Christmas Story</h3>
+                <p class="media-card__meta">1983</p>
+                <p class="media-card__text">Nine-year-old Ralphie dreams of one gift only: a Red Ryder BB gun.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=A+Christmas+Story+1983+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Miracle on 34th Street"><span class="media-card__emoji" aria-hidden="true">🏬</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Miracle on 34th Street</h3>
+                <p class="media-card__meta">1947</p>
+                <p class="media-card__text">A kind department store Santa insists he is the real Santa Claus, and a court must decide.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Miracle+on+34th+Street+1947+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="It&#x27;s a Wonderful Life"><span class="media-card__emoji" aria-hidden="true">👼</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">It&#x27;s a Wonderful Life</h3>
+                <p class="media-card__meta">1946</p>
+                <p class="media-card__text">George Bailey discovers how much his life has mattered on one Christmas Eve.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=It%27s+a+Wonderful+Life+1946+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="White Christmas"><span class="media-card__emoji" aria-hidden="true">🎹</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">White Christmas</h3>
+                <p class="media-card__meta">1954</p>
+                <p class="media-card__text">A musical comedy with Bing Crosby and Danny Kaye, named after the famous song.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=White+Christmas+1954+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-animated">
+        <h2 id="sec-animated" class="section-title">Animated films and TV specials</h2>
+        <ul class="media-grid">
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="The Polar Express"><span class="media-card__emoji" aria-hidden="true">🚂</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">The Polar Express</h3>
+                <p class="media-card__meta">2004</p>
+                <p class="media-card__text">A boy boards a magical train to the North Pole in this animated adventure.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=The+Polar+Express+2004+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="How the Grinch Stole Christmas!"><span class="media-card__emoji" aria-hidden="true">💚</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">How the Grinch Stole Christmas!</h3>
+                <p class="media-card__meta">1966</p>
+                <p class="media-card__text">The classic animated TV special based on the Dr. Seuss book.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=How+the+Grinch+Stole+Christmas+1966" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="A Charlie Brown Christmas"><span class="media-card__emoji" aria-hidden="true">🏀</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">A Charlie Brown Christmas</h3>
+                <p class="media-card__meta">1965</p>
+                <p class="media-card__text">Charlie Brown looks for the true meaning of Christmas in this gentle TV special.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=A+Charlie+Brown+Christmas+1965" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Rudolph the Red-Nosed Reindeer"><span class="media-card__emoji" aria-hidden="true">🦌</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Rudolph the Red-Nosed Reindeer</h3>
+                <p class="media-card__meta">1964</p>
+                <p class="media-card__text">A stop-motion TV special about the reindeer with the shiny red nose.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Rudolph+the+Red-Nosed+Reindeer+1964" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Klaus"><span class="media-card__emoji" aria-hidden="true">📮</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Klaus</h3>
+                <p class="media-card__meta">2019</p>
+                <p class="media-card__text">A young postman and a toymaker create the legend of Santa in this animated film.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Klaus+2019+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Arthur Christmas"><span class="media-card__emoji" aria-hidden="true">🛷</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Arthur Christmas</h3>
+                <p class="media-card__meta">2011</p>
+                <p class="media-card__text">Santa&#x27;s youngest son races to deliver one forgotten gift.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Arthur+Christmas+2011+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="The Nightmare Before Christmas"><span class="media-card__emoji" aria-hidden="true">🎃</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">The Nightmare Before Christmas</h3>
+                <p class="media-card__meta">1993</p>
+                <p class="media-card__text">Jack Skellington finds Christmas Town. Is it a Halloween or a Christmas movie? Fans love to argue.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=The+Nightmare+Before+Christmas+1993+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-romcom">
+        <h2 id="sec-romcom" class="section-title">Comedy and romance</h2>
+        <ul class="media-grid">
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Love Actually"><span class="media-card__emoji" aria-hidden="true">💞</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Love Actually</h3>
+                <p class="media-card__meta">2003</p>
+                <p class="media-card__text">Interwoven love stories in London in the weeks before Christmas. Check the rating before watching with kids.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Love+Actually+2003+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="The Holiday"><span class="media-card__emoji" aria-hidden="true">🏡</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">The Holiday</h3>
+                <p class="media-card__meta">2006</p>
+                <p class="media-card__text">Two women swap homes for Christmas and find unexpected romance.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=The+Holiday+2006+official+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="National Lampoon&#x27;s Christmas Vacation"><span class="media-card__emoji" aria-hidden="true">🚗</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">National Lampoon&#x27;s Christmas Vacation</h3>
+                <p class="media-card__meta">1989</p>
+                <p class="media-card__text">The Griswold family tries to have a perfect Christmas, and everything goes wrong.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=National+Lampoon%27s+Christmas+Vacation+1989+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="The Muppet Christmas Carol"><span class="media-card__emoji" aria-hidden="true">🧸</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">The Muppet Christmas Carol</h3>
+                <p class="media-card__meta">1992</p>
+                <p class="media-card__text">Michael Caine stars as Scrooge as the Muppets tell Dickens&#x27; story.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=The+Muppet+Christmas+Carol+1992+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-fun">
+        <h2 id="sec-fun" class="section-title">New Year and fun debates</h2>
+        <ul class="media-grid">
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="Die Hard"><span class="media-card__emoji" aria-hidden="true">💥</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">Die Hard</h3>
+                <p class="media-card__meta">1988</p>
+                <p class="media-card__text">An action movie set at a Christmas Eve office party. Is it a Christmas movie? It is a famous debate, and it is rated R.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=Die+Hard+1988+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="media-card">
+              <div class="media-card__player" data-video-id="" data-title="When Harry Met Sally..."><span class="media-card__emoji" aria-hidden="true">🎆</span></div>
+              <div class="media-card__body">
+                <h3 class="media-card__title">When Harry Met Sally...</h3>
+                <p class="media-card__meta">1989</p>
+                <p class="media-card__text">A romantic comedy whose ending takes place on New Year&#x27;s Eve.</p>
+                <a class="btn btn--ghost btn--small btn--link" href="https://www.youtube.com/results?search_query=When+Harry+Met+Sally+1989+trailer" target="_blank" rel="noopener">Watch trailer on YouTube</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="info">
+        <h2>Plan your movie night</h2>
+        <p>Pick one film per night in December, make a <a href="articles/how-to-set-up-a-hot-chocolate-bar.html">hot chocolate bar</a> and let everyone vote. Ratings differ by country, so check them before watching with kids.</p>
+      </section>
+      <aside class="ad-slot ad-slot--wide" data-ad="wide" aria-label="Advertisement" hidden></aside>
+    </main>
+
+    <aside class="ad-slot ad-slot--side" data-ad="side-right" aria-label="Advertisement" hidden></aside>
+  </div>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="index.html">Secret Santa</a></li>
+        <li><a href="countdown.html">Christmas Countdown</a></li>
+        <li><a href="events.html">December Events</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>Made for the holidays. Draws happen in your browser and are never stored.</p>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/media.js"></script>
+  <script src="js/ads-config.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

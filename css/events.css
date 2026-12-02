@@ -1,0 +1,45 @@
+/* December events page: section headings, filters, month-long scenes, timeline. */
+
+
+/* ---------- All-month scenes ---------- */
+.scenes { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.scene { background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: var(--radius-lg); padding: 1.1rem; }
+.scene__emoji { display: block; font-size: 2rem; }
+.scene h3 { font-family: var(--font-body); font-size: 1.1rem; margin: 0.4rem 0 0.25rem; color: var(--snow); }
+.scene p { margin: 0; font-size: 0.95rem; color: #cfe0d6; }
+
+/* ---------- Filters ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0 1.5rem; }
+.filter { font: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; padding: 0.4rem 1rem; border-radius: 999px; border: 2px solid rgba(255, 255, 255, 0.35); background: transparent; color: var(--snow); }
+.filter:hover { background: rgba(255, 255, 255, 0.1); }
+.filter[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--pine-900); }
+
+/* ---------- Timeline ---------- */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+
+.event { --accent: var(--cranberry); display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 1rem; align-items: start; }
+.event[data-category="holiday"] { --accent: var(--gold-dark); }
+.event[data-category="celebration"] { --accent: #2f8f6a; }
+.event[data-category="shopping"] { --accent: #3f7cac; }
+.event[data-category="entertainment"] { --accent: #8a5a9e; }
+
+.event__date { display: grid; place-items: center; text-align: center; line-height: 1.1; padding: 0.6rem 0.25rem; border-radius: var(--radius-sm); background: var(--accent); color: #fff; }
+.event__month { font-size: 0.85rem; font-weight: 700; }
+.event__day { font-family: var(--font-display); font-size: 1.6rem; }
+
+.event__card { background: var(--snow); color: var(--ink); border-left: 6px solid var(--accent); border-radius: var(--radius-lg); padding: 1rem 1.25rem; box-shadow: var(--shadow); }
+.event__title { font-family: var(--font-body); font-size: 1.15rem; margin: 0 0 0.35rem; }
+.event__card p { margin: 0 0 0.5rem; }
+.event__note { font-size: 0.9rem; color: var(--muted); }
+.event__meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0 !important; }
+
+.tag { font-size: 0.8rem; font-weight: 700; padding: 0.15rem 0.7rem; border-radius: 999px; background: color-mix(in srgb, var(--accent) 16%, white); }
+.event__status { font-size: 0.8rem; font-weight: 800; padding: 0.15rem 0.7rem; border-radius: 999px; background: var(--pine-700); color: var(--gold); }
+
+.event.is-past { opacity: 0.55; }
+.event.is-today .event__card, .event.is-next .event__card { outline: 3px solid var(--gold); }
+
+@media (max-width: 480px) {
+  .event { grid-template-columns: 60px minmax(0, 1fr); gap: 0.6rem; }
+  .event__card { padding: 0.9rem 1rem; }
+}

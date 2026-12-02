@@ -1,0 +1,118 @@
+/* ---------- Layout pieces ---------- */
+
+
+.hero { text-align: center; padding: 1.5rem 0 2rem; }
+.hero__title { font-size: clamp(2.4rem, 7vw, 3.75rem); text-wrap: balance; }
+.hero__text { max-width: 52ch; margin-inline: auto; color: #d5e2da; }
+
+/* ---------- Card & form ---------- */
+.card {
+  background: var(--snow); color: var(--ink);
+  border-radius: var(--radius-lg); padding: clamp(1.25rem, 4vw, 2rem);
+  box-shadow: var(--shadow);
+  border-top: 6px solid var(--cranberry);
+}
+
+.field-group { border: 0; padding: 0; margin: 0 0 1.75rem; min-width: 0; }
+.legend { font-weight: 800; font-size: 1.1rem; padding: 0; margin-bottom: 0.75rem; }
+.legend__hint { font-weight: 400; color: var(--muted); font-size: 0.9rem; margin-left: 0.4rem; }
+
+.grid-3 { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.field label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.25rem; }
+
+input, select {
+  width: 100%; font: inherit; color: var(--ink);
+  padding: 0.65rem 0.8rem; background: #fff;
+  border: 2px solid var(--line); border-radius: var(--radius-sm);
+}
+input:focus, select:focus { border-color: var(--pine-500); outline: none; box-shadow: 0 0 0 3px rgba(31, 86, 64, 0.25); }
+
+.participants { list-style: none; margin: 0 0 0.75rem; padding: 0; display: grid; gap: 0.5rem; }
+.participant { display: flex; gap: 0.5rem; }
+.participant__remove { flex: none; width: 2.75rem; border: 2px solid var(--line); background: #fff; border-radius: var(--radius-sm); cursor: pointer; font-size: 1.1rem; color: var(--cranberry); }
+.participant__remove:hover { background: #fdeceb; }
+
+.exclusion-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.exclusion-form select { flex: 1 1 140px; width: auto; }
+
+.chips { list-style: none; padding: 0; margin: 0.75rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.5rem; background: #e8f1ec; color: var(--pine-700); border-radius: 999px; padding: 0.25rem 0.5rem 0.25rem 0.9rem; font-weight: 600; font-size: 0.95rem; }
+.chip button { border: 0; background: transparent; cursor: pointer; font-size: 1.1rem; line-height: 1; color: var(--cranberry); padding: 0.15rem 0.4rem; }
+
+.form-error { background: #fdeceb; color: var(--cranberry-dark); border-left: 4px solid var(--cranberry); padding: 0.75rem 1rem; border-radius: var(--radius-sm); font-weight: 600; }
+
+/* ---------- Buttons ---------- */
+.btn { font: inherit; font-weight: 800; cursor: pointer; border-radius: 999px; padding: 0.65rem 1.4rem; border: 2px solid transparent; transition: transform 0.15s, background 0.15s; }
+.btn:active { transform: scale(0.97); }
+.btn--large { padding: 0.9rem 2rem; font-size: 1.15rem; }
+.btn--small { padding: 0.4rem 1rem; font-size: 0.95rem; }
+.btn--primary { background: var(--cranberry); color: #fff; width: 100%; }
+.btn--primary:hover { background: var(--cranberry-dark); }
+.btn--ghost { background: transparent; color: var(--pine-700); border-color: var(--pine-500); }
+.btn--ghost:hover { background: #e8f1ec; }
+.btn--gold { background: var(--gold); color: var(--pine-900); }
+.btn--gold:hover { background: var(--gold-dark); }
+.btn--wa { background: #1f9d55; color: #fff; text-decoration: none; display: inline-block; }
+
+/* ---------- Organizer results ---------- */
+.links { list-style: none; margin: 0; display: grid; gap: 0.75rem; }
+.link-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding-bottom: 0.75rem; border-bottom: 1px dashed var(--line); }
+.link-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.link-row__name { font-weight: 800; font-size: 1.1rem; }
+.link-row__buttons { display: flex; gap: 0.5rem; }
+.actions { display: flex; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; flex-wrap: wrap; }
+.actions .btn--ghost { color: var(--snow); border-color: rgba(255,255,255,0.4); }
+.actions .btn--ghost:hover { background: rgba(255,255,255,0.1); }
+
+/* ---------- Gift reveal (the memorable moment) ---------- */
+.gift {
+  position: relative; text-align: center; color: var(--pine-900);
+  background: var(--snow); border-radius: var(--radius-lg);
+  padding: 3rem 1.5rem 2.5rem; margin: 1.5rem 0; box-shadow: var(--shadow); overflow: hidden;
+}
+.gift::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 28px; transform: translateX(-50%); background: var(--cranberry); }
+.gift > * { position: relative; z-index: 1; }
+.gift__event { font-weight: 800; color: var(--cranberry); margin-bottom: 0.25rem; }
+.gift__title { font-size: clamp(2rem, 6vw, 3rem); background: var(--snow); display: inline-block; padding: 0 0.75rem; }
+.gift__result { background: var(--snow); padding: 1rem; animation: pop 0.5s ease-out; }
+.gift__label { margin: 0; color: var(--muted); }
+.gift__name { font-family: var(--font-display); font-size: clamp(2.75rem, 12vw, 5rem); color: var(--cranberry); margin: 0.25rem 0; line-height: 1.1; word-break: break-word; }
+.gift__details { color: var(--pine-700); font-weight: 600; }
+.gift__note { font-style: italic; color: var(--muted); margin: 0; }
+.gift:has(.gift__result:not([hidden]))::before { display: none; }
+@keyframes pop { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* ---------- Ads & content ---------- */
+
+.info { color: #d5e2da; }
+.info h2 { color: var(--gold); font-size: 2rem; }
+.info h3 { font-size: 1.15rem; margin-top: 1.5rem; color: var(--snow); }
+.steps { padding-left: 1.25rem; }
+.link { font-weight: 600; }
+
+/* ---------- Toast ---------- */
+.toast { position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%); background: var(--snow); color: var(--pine-900); font-weight: 800; padding: 0.7rem 1.4rem; border-radius: 999px; box-shadow: var(--shadow); z-index: 10; animation: pop 0.25s ease-out; }
+
+/* ---------- Participant row with wish list ---------- */
+.participant { flex-wrap: wrap; }
+.participant__name { flex: 1 1 140px; width: auto; }
+.participant__wish { flex: 2 1 200px; width: auto; }
+.gift__wish { background: #fff3d6; color: var(--pine-900); border-radius: var(--radius-sm); padding: 0.6rem 1rem; font-weight: 600; }
+
+/* ---------- Text pages ---------- */
+.prose h1 { font-size: 2.5rem; color: var(--cranberry); }
+.prose h2 { font-size: 1.6rem; color: var(--pine-700); margin-top: 1.5rem; }
+.prose a { color: var(--cranberry); font-weight: 600; }
+
+/* ---------- Countdown ---------- */
+.countdown { margin-bottom: 1.5rem; text-align: center; }
+.countdown__title { font-size: 2rem; color: var(--cranberry); }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+.tile { background: var(--pine-700); color: var(--snow); border-radius: var(--radius-sm); padding: 0.9rem 0.25rem; display: grid; }
+.tile__num { font-family: var(--font-display); font-size: clamp(2rem, 8vw, 3.5rem); line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
+.tile__label { font-size: 0.85rem; color: #cfe0d6; }
+.countdown__note { margin: 1rem 0 0; font-weight: 600; color: var(--muted); }
+
+/* ---------- Section headings (shared) ---------- */
+.section-title { font-size: clamp(1.8rem, 5vw, 2.4rem); color: var(--gold); margin: 2.5rem 0 0.5rem; }
+.section-lead { color: #d5e2da; }

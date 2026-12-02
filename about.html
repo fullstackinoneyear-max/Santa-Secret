@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About – Secret Santa Generator</title>
+  <meta name="description" content="About the free Secret Santa generator: a simple, private way to draw names for a gift exchange.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Secret Santa Generator, go to home page">
+        <span class="brand__icon" aria-hidden="true">🎁</span>
+        <span class="brand__name">Secret Santa</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="index.html">Secret Santa</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="ad-slot ad-slot--side" data-ad="side-left" aria-label="Advertisement" hidden></aside>
+
+    <main class="container">
+      <article class="prose card">
+        <h1>About this site</h1>
+        <p>This is a free Secret Santa generator built to be fast, private and simple. You add the names, and every person gets a link that reveals only the name they drew.</p>
+        <h2>Why it is private</h2>
+        <p>The draw runs entirely in your browser. There is no account and no database. The result for each person is packed inside their own link, so nobody can look up the full list.</p>
+        <h2>How the draw works</h2>
+        <p>Names are shuffled with your browser's secure random number generator. The draw is repeated until nobody gets themselves and no excluded pair is matched.</p>
+        <p><a href="index.html">Start a Secret Santa draw</a> or see the <a href="countdown.html">Christmas countdown</a>.</p>
+      </article>
+      <aside class="ad-slot ad-slot--wide" data-ad="wide" aria-label="Advertisement" hidden></aside>
+    </main>
+
+    <aside class="ad-slot ad-slot--side" data-ad="side-right" aria-label="Advertisement" hidden></aside>
+  </div>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="index.html">Secret Santa</a></li>
+        <li><a href="countdown.html">Christmas Countdown</a></li>
+        <li><a href="events.html">December Events</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>Made for the holidays. Draws happen in your browser and are never stored.</p>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/ads-config.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

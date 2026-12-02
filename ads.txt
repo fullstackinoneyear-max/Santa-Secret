@@ -1,0 +1,2 @@
+# Paste the ads.txt line from your Adsterra dashboard here, one line per network.
+# Lines that start with # are comments and are ignored.

@@ -1,0 +1,72 @@
+/* ---------- Header & navigation ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  padding: 0.75rem 1rem;
+  background: rgba(12, 36, 28, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.site-header__inner { max-width: 1180px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+
+.brand { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--snow); }
+.brand__icon { font-size: 1.5rem; }
+.brand__name { font-family: var(--font-display); font-size: 1.75rem; line-height: 1; }
+
+.nav__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.nav__list a { display: block; padding: 0.4rem 0.9rem; border-radius: 999px; text-decoration: none; color: #d5e2da; font-weight: 600; font-size: 0.95rem; }
+.nav__list a:hover { background: rgba(255, 255, 255, 0.1); color: var(--snow); }
+.nav__list a[aria-current="page"] { background: var(--cranberry); color: #fff; }
+
+/* Hamburger button (mobile only) */
+.nav-toggle { display: none; }
+
+@media (max-width: 1060px) {
+  .nav-toggle {
+    display: inline-flex; flex-direction: column; justify-content: center; gap: 5px;
+    width: 44px; height: 44px; padding: 0 11px;
+    background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px; cursor: pointer;
+  }
+  .nav-toggle__bar { display: block; height: 2px; border-radius: 2px; background: var(--snow); transition: transform 0.25s, opacity 0.2s; }
+  .site-header.is-open .nav-toggle__bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .site-header.is-open .nav-toggle__bar:nth-child(2) { opacity: 0; }
+  .site-header.is-open .nav-toggle__bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* Dropdown panel under the header */
+  .nav {
+    position: absolute; top: 100%; left: 0; right: 0;
+    padding: 0.5rem 1rem 1rem;
+    background: var(--pine-900); border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: var(--shadow);
+    visibility: hidden; opacity: 0; transform: translateY(-8px);
+    transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+  }
+  .site-header.is-open .nav { visibility: visible; opacity: 1; transform: none; }
+  .nav__list { flex-direction: column; gap: 0.25rem; max-width: 760px; margin-inline: auto; }
+  .nav__list a { padding: 0.85rem 1rem; border-radius: 12px; font-size: 1.05rem; }
+}
+
+/* ---------- Page grid: ad | content | ad ---------- */
+.page { position: relative; z-index: 1; display: block; padding: 0 1rem; }
+.container { width: min(100%, 760px); margin-inline: auto; padding-bottom: 3rem; }
+
+@media (min-width: 1180px) {
+  .page { display: grid; grid-template-columns: 160px minmax(0, 760px) 160px; justify-content: center; gap: 2rem; align-items: start; }
+  .container { width: 100%; grid-column: 2; grid-row: 1; }
+  [data-ad="side-left"] { grid-column: 1; grid-row: 1; }
+  [data-ad="side-right"] { grid-column: 3; grid-row: 1; }
+}
+
+/* ---------- Ad slots (hidden until an ad is configured in js/ads-config.js) ---------- */
+.ad-slot { display: grid; justify-items: center; align-content: start; gap: 0.35rem; }
+.ad-slot::before { content: "Advertisement"; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255, 255, 255, 0.45); }
+.ad-slot iframe { max-width: 100%; border: 0; }
+.ad-slot--wide { margin: 2.5rem 0 0; }
+.ad-slot--side { display: none; width: 160px; position: sticky; top: 5.5rem; margin-top: 2rem; }
+@media (min-width: 1180px) { .ad-slot--side { display: grid; } }
+
+/* ---------- Footer ---------- */
+.site-footer { position: relative; z-index: 1; text-align: center; padding: 2rem 1rem; color: #a9bbb2; font-size: 0.9rem; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+.footer-links { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; }
+.footer-links a { color: #d5e2da; }

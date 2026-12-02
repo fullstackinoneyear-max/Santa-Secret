@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secret Santa Generator – Free, No Sign-Up | Draw Names Online</title>
+  <meta name="description" content="Free Secret Santa generator. Add names, a budget, wish lists and exclusions, then send each person a private link. No sign-up, no email, no app.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Secret Santa Generator, go to home page">
+        <span class="brand__icon" aria-hidden="true">🎁</span>
+        <span class="brand__name">Secret Santa</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="index.html" aria-current="page">Secret Santa</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="ad-slot ad-slot--side" data-ad="side-left" aria-label="Advertisement" hidden></aside>
+
+    <main class="container">
+      <!-- VIEW 1: setup form -->
+      <section id="view-setup" class="view" aria-labelledby="setup-title">
+        <div class="hero">
+          <h1 id="setup-title" class="hero__title">Draw names for your Secret Santa</h1>
+          <p class="hero__text">Add your group and everyone gets a private link that shows only who they drew. No sign-up, no email.</p>
+        </div>
+
+        <form id="setup-form" class="card" novalidate>
+          <fieldset class="field-group">
+            <legend class="legend">The event</legend>
+            <div class="grid-3">
+              <div class="field">
+                <label for="event-name">Event name</label>
+                <input id="event-name" type="text" maxlength="60" placeholder="Office Secret Santa">
+              </div>
+              <div class="field">
+                <label for="event-budget">Budget</label>
+                <input id="event-budget" type="text" maxlength="20" placeholder="$25">
+              </div>
+              <div class="field">
+                <label for="event-date">Gift exchange date</label>
+                <input id="event-date" type="date">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend class="legend">Who is playing? <span class="legend__hint">At least 3 people. Wish lists are optional.</span></legend>
+            <ul id="participants" class="participants"></ul>
+            <button type="button" id="add-participant" class="btn btn--ghost">Add person</button>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend class="legend">Who should not draw each other? <span class="legend__hint">Optional, for couples or roommates</span></legend>
+            <div class="exclusion-form">
+              <label class="visually-hidden" for="excl-a">First person</label>
+              <select id="excl-a"></select>
+              <span aria-hidden="true">and</span>
+              <label class="visually-hidden" for="excl-b">Second person</label>
+              <select id="excl-b"></select>
+              <button type="button" id="add-exclusion" class="btn btn--ghost">Add rule</button>
+            </div>
+            <ul id="exclusions" class="chips"></ul>
+          </fieldset>
+
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn--primary btn--large">Draw names</button>
+        </form>
+      </section>
+
+      <!-- VIEW 2: organizer results -->
+      <section id="view-results" class="view" aria-labelledby="results-title" hidden>
+        <div class="hero">
+          <h2 id="results-title" class="hero__title">The names are drawn</h2>
+          <p class="hero__text">Send each person their own link. <strong>Do not open them yourself</strong>, or you will spoil your own surprise.</p>
+        </div>
+        <ul id="links" class="card links"></ul>
+        <div class="actions">
+          <button type="button" id="copy-all" class="btn btn--ghost">Copy all links</button>
+          <button type="button" id="start-over" class="btn btn--ghost">Start over</button>
+        </div>
+      </section>
+
+      <!-- VIEW 3: participant reveal -->
+      <section id="view-reveal" class="view" aria-labelledby="reveal-title" hidden>
+        <article class="gift">
+          <p id="reveal-event" class="gift__event"></p>
+          <h2 id="reveal-title" class="gift__title"></h2>
+          <button type="button" id="reveal-btn" class="btn btn--gold btn--large">Open your gift</button>
+          <div id="reveal-result" class="gift__result" hidden>
+            <p class="gift__label">You are Secret Santa for</p>
+            <p id="reveal-name" class="gift__name"></p>
+            <p id="reveal-details" class="gift__details"></p>
+            <p id="reveal-wish" class="gift__wish" hidden></p>
+            <p class="gift__note">Keep it secret!</p>
+          </div>
+        </article>
+        <p class="center"><a href="index.html" class="link">Organize your own Secret Santa</a></p>
+      </section>
+
+      <section class="info" aria-labelledby="info-title">
+        <h2 id="info-title">How the Secret Santa generator works</h2>
+        <ol class="steps">
+          <li>Enter the names of everyone in your group, plus a budget and date.</li>
+          <li>Add wish lists, and rules for people who should not draw each other.</li>
+          <li>Press Draw names and send each person their private link.</li>
+        </ol>
+
+        <h3>Is it really private?</h3>
+        <p>Yes. The draw happens in your browser and nothing is stored on a server. Each link carries only one person's result, so nobody can see the full list, not even this site. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+
+        <h3>What is Secret Santa?</h3>
+        <p>It is a gift exchange where each person is randomly assigned one other person to buy a gift for, usually with a set spending limit. It is popular with families, friends and coworkers at Christmas.</p>
+
+        <h3>How much time is left?</h3>
+        <p>Check the <a href="countdown.html">Christmas countdown</a> to see how many days you have to shop.</p>
+
+        <h3>Need ideas?</h3>
+        <p>Read our <a href="articles.html">Christmas and New Year guides</a> on gifts, budgets, traditions and parties.</p>
+      </section>
+      <aside class="ad-slot ad-slot--wide" data-ad="wide" aria-label="Advertisement" hidden></aside>
+    </main>
+
+    <aside class="ad-slot ad-slot--side" data-ad="side-right" aria-label="Advertisement" hidden></aside>
+  </div>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="index.html">Secret Santa</a></li>
+        <li><a href="countdown.html">Christmas Countdown</a></li>
+        <li><a href="events.html">December Events</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>Made for the holidays. Draws happen in your browser and are never stored.</p>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/codec.js"></script>
+  <script src="js/draw.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ads-config.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

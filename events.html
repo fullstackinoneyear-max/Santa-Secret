@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>December Events Calendar: Christmas and New Year Traditions Around the World</title>
+  <meta name="description" content="A day-by-day guide to December events: Hanukkah, St. Nicholas Day, Las Posadas, Christmas Eve, Boxing Day, Kwanzaa, New Year&#x27;s Eve traditions and more.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/events.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Secret Santa Generator, go to home page">
+        <span class="brand__icon" aria-hidden="true">🎁</span>
+        <span class="brand__name">Secret Santa</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="index.html">Secret Santa</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="ad-slot ad-slot--side" data-ad="side-left" aria-label="Advertisement" hidden></aside>
+
+    <main class="container">
+      <div class="hero">
+        <h1 class="hero__title">What happens in December?</h1>
+        <p class="hero__text">Christmas and New Year traditions, festivals and celebrations from around the world, day by day.</p>
+      </div>
+
+      <section aria-labelledby="month-title">
+        <h2 id="month-title" class="section-title">All month long</h2>
+        <p class="section-lead">These scenes show up all through December.</p>
+        <ul class="scenes">
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">🎪</span><h3>Christmas markets</h3><p>Wooden stalls, hot drinks, handmade gifts and twinkling lights in town squares, especially in Germany and Central Europe.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">🎶</span><h3>Carol singing</h3><p>Choirs, schools and neighbors sing carols in churches, malls and on doorsteps.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">💡</span><h3>Light displays</h3><p>Streets and houses glow with lights. Many cities hold a big tree lighting at the start of the season.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">🩰</span><h3>The Nutcracker</h3><p>Theaters around the world stage Tchaikovsky&#x27;s ballet, a family favorite every December.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">🍪</span><h3>Cookie baking</h3><p>Gingerbread, sugar cookies and family recipes fill kitchens and gift boxes.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">🎬</span><h3>Holiday movies</h3><p>Classic films and new releases are on TV and streaming all month.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">🎄</span><h3>Decorating the tree</h3><p>Families trim the tree with ornaments, lights and a star or angel on top.</p></li>
+          <li class="scene"><span class="scene__emoji" aria-hidden="true">☕</span><h3>Hot cocoa season</h3><p>Cocoa, mulled drinks and festive treats are everywhere in the colder countries.</p></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="days-title">
+        <h2 id="days-title" class="section-title">Day by day</h2>
+        <p class="section-lead">From Advent calendars on Dec 1 to the Rose Parade on Jan 1. Pick a type to filter the list.</p>
+        <div class="filters" role="group" aria-label="Filter events by type">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="holiday" aria-pressed="false">Faith & holidays</button>
+          <button type="button" class="filter" data-filter="tradition" aria-pressed="false">Traditions</button>
+          <button type="button" class="filter" data-filter="celebration" aria-pressed="false">Celebrations</button>
+          <button type="button" class="filter" data-filter="shopping" aria-pressed="false">Shopping & sales</button>
+          <button type="button" class="filter" data-filter="entertainment" aria-pressed="false">TV, sports & fun</button>
+        </div>
+        <ol class="timeline">
+          <li class="event" data-category="tradition" data-start="12-01">
+            <time class="event__date" datetime="12-01"><span class="event__month">Dec</span><span class="event__day">1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🗓️</span> Advent calendar doors open</h3>
+              <p>Families open one door a day until Christmas Eve, each hiding a treat, a toy or a small surprise.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-01">
+            <time class="event__date" datetime="12-01"><span class="event__month">Dec</span><span class="event__day">1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🧝</span> The Elf on the Shelf arrives</h3>
+              <p>Many families welcome the scout elf around December 1. It shows up in a new spot every morning until Christmas Eve.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-01">
+            <time class="event__date" datetime="12-01"><span class="event__month">Dec</span><span class="event__day">1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">💝</span> Giving Tuesday</h3>
+              <p>A global day of giving held on the Tuesday after US Thanksgiving, when people donate money, time and goods.</p>
+            <p class="event__note">In 2026 it falls on Dec 1. The date moves each year.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="holiday" data-start="12-04" data-end="12-12">
+            <time class="event__date" datetime="12-04"><span class="event__month">Dec</span><span class="event__day">4–12</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🕎</span> Hanukkah</h3>
+              <p>The Jewish Festival of Lights lasts eight nights. Families light one more candle on the menorah each night, play dreidel and eat latkes.</p>
+            <p class="event__note">Dates shown are for 2026 (it starts at sundown on Dec 4). They change every year.</p>
+              <p class="event__meta"><span class="tag">Faith & holidays</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-05" data-end="12-06">
+            <time class="event__date" datetime="12-05"><span class="event__month">Dec</span><span class="event__day">5–6</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">👞</span> St. Nicholas Day</h3>
+              <p>Children in Germany, the Netherlands and other countries leave shoes out and wake up to sweets and small gifts. It is one of the roots of the Santa Claus story.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="holiday" data-start="12-12">
+            <time class="event__date" datetime="12-12"><span class="event__month">Dec</span><span class="event__day">12</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🌹</span> Our Lady of Guadalupe</h3>
+              <p>A major festival in Mexico, with processions, music, flowers and special food.</p>
+              <p class="event__meta"><span class="tag">Faith & holidays</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="holiday" data-start="12-13">
+            <time class="event__date" datetime="12-13"><span class="event__month">Dec</span><span class="event__day">13</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🕯️</span> St. Lucia Day</h3>
+              <p>In Sweden and across the Nordic countries, children dress in white with candle crowns, sing songs and share saffron buns at dawn.</p>
+              <p class="event__meta"><span class="tag">Faith & holidays</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-16" data-end="12-24">
+            <time class="event__date" datetime="12-16"><span class="event__month">Dec</span><span class="event__day">16–24</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🪅</span> Las Posadas</h3>
+              <p>Nine nights of processions in Mexico and Latin America reenact the journey of Mary and Joseph, ending with songs, food and piñatas.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="shopping" data-start="12-19">
+            <time class="event__date" datetime="12-19"><span class="event__month">Dec</span><span class="event__day">19</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🛍️</span> Super Saturday</h3>
+              <p>The last Saturday before Christmas is one of the busiest shopping days of the year in the US.</p>
+            <p class="event__note">In 2026 it falls on Dec 19. It is always the last Saturday before Dec 25.</p>
+              <p class="event__meta"><span class="tag">Shopping & sales</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-21">
+            <time class="event__date" datetime="12-21"><span class="event__month">Dec</span><span class="event__day">21</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">❄️</span> Winter solstice</h3>
+              <p>The shortest day of the year in the Northern Hemisphere and the longest in the Southern. People celebrate the return of the light with candles, bonfires and Yule traditions.</p>
+            <p class="event__note">The exact day is Dec 21 or 22, depending on the year.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-23">
+            <time class="event__date" datetime="12-23"><span class="event__month">Dec</span><span class="event__day">23</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🌱</span> Night of the Radishes</h3>
+              <p>In Oaxaca, Mexico, artists carve giant radishes into nativity scenes and figures for a famous contest.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="entertainment" data-start="12-23">
+            <time class="event__date" datetime="12-23"><span class="event__month">Dec</span><span class="event__day">23</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🪵</span> Festivus</h3>
+              <p>The made-up holiday from the TV show Seinfeld, with a bare aluminum pole, the Airing of Grievances and Feats of Strength. Fans still celebrate it as a joke.</p>
+              <p class="event__meta"><span class="tag">TV, sports & fun</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-24">
+            <time class="event__date" datetime="12-24"><span class="event__month">Dec</span><span class="event__day">24</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🍽️</span> Christmas Eve dinner</h3>
+              <p>For many families the big meal is on the 24th: Nochebuena in Spanish-speaking countries, the ceia de Natal in Portuguese-speaking ones and Heiligabend in Germany.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="holiday" data-start="12-24">
+            <time class="event__date" datetime="12-24"><span class="event__month">Dec</span><span class="event__day">24</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">⛪</span> Midnight Mass and candlelight services</h3>
+              <p>Churches around the world hold late services with carols, candles and nativity readings.</p>
+              <p class="event__meta"><span class="tag">Faith & holidays</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-24">
+            <time class="event__date" datetime="12-24"><span class="event__month">Dec</span><span class="event__day">24</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🍪</span> Cookies and milk for Santa</h3>
+              <p>Kids hang stockings, leave cookies and milk (and a carrot for the reindeer) and try to go to bed early.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="entertainment" data-start="12-24">
+            <time class="event__date" datetime="12-24"><span class="event__month">Dec</span><span class="event__day">24</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🛰️</span> NORAD Tracks Santa</h3>
+              <p>Every Christmas Eve, NORAD follows Santa&#x27;s sleigh around the world, with a website, app and phone line for kids.</p>
+              <p class="event__meta"><span class="tag">TV, sports & fun</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-25">
+            <time class="event__date" datetime="12-25"><span class="event__month">Dec</span><span class="event__day">25</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🎁</span> Opening gifts</h3>
+              <p>Christmas morning starts with stockings and presents under the tree, often still in pajamas.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-25">
+            <time class="event__date" datetime="12-25"><span class="event__month">Dec</span><span class="event__day">25</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🍗</span> Christmas dinner</h3>
+              <p>Roast turkey, ham, bacalhau or a family favorite: the Christmas meal brings relatives together around one table.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-25">
+            <time class="event__date" datetime="12-25"><span class="event__month">Dec</span><span class="event__day">25</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">👑</span> The monarch&#x27;s Christmas message</h3>
+              <p>In the United Kingdom and the Commonwealth, the monarch gives a televised Christmas message in the afternoon.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="entertainment" data-start="12-25">
+            <time class="event__date" datetime="12-25"><span class="event__month">Dec</span><span class="event__day">25</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🏀</span> Christmas Day games</h3>
+              <p>The NBA has played games on Dec 25 for decades, and the NFL often schedules some as well.</p>
+              <p class="event__meta"><span class="tag">TV, sports & fun</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="entertainment" data-start="12-25">
+            <time class="event__date" datetime="12-25"><span class="event__month">Dec</span><span class="event__day">25</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🎬</span> Holiday movie marathon</h3>
+              <p>Families watch classics like Home Alone, Elf and It&#x27;s a Wonderful Life on the couch.</p>
+              <p class="event__meta"><span class="tag">TV, sports & fun</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="shopping" data-start="12-26">
+            <time class="event__date" datetime="12-26"><span class="event__month">Dec</span><span class="event__day">26</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">📦</span> Boxing Day</h3>
+              <p>A public holiday in the UK, Canada, Australia and other countries, known for big sales and football matches.</p>
+              <p class="event__meta"><span class="tag">Shopping & sales</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="holiday" data-start="12-26" data-end="01-01">
+            <time class="event__date" datetime="12-26"><span class="event__month">Dec–Jan</span><span class="event__day">26–1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🕯️</span> Kwanzaa</h3>
+              <p>A seven-day celebration of African American culture and community. Each day honors one principle, and a candle is lit on the kinara.</p>
+              <p class="event__meta"><span class="tag">Faith & holidays</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-26">
+            <time class="event__date" datetime="12-26"><span class="event__month">Dec</span><span class="event__day">26</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">⛵</span> Sydney to Hobart yacht race</h3>
+              <p>Dozens of yachts leave Sydney Harbour on Boxing Day for one of the most famous ocean races in the world.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-27" data-end="12-30">
+            <time class="event__date" datetime="12-27"><span class="event__month">Dec</span><span class="event__day">27–30</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🛋️</span> Twixmas</h3>
+              <p>The quiet days between Christmas and New Year are for leftovers, board games, returns and planning the year ahead.</p>
+            <p class="event__note">Twixmas is a nickname used in the UK.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🌐</span> Ball drop in Times Square</h3>
+              <p>Since 1907, crowds in New York City have watched the glittering ball slide down its pole to count down the last seconds of the year.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🎆</span> Fireworks around the world</h3>
+              <p>Midnight reaches the Pacific first, so Sydney and Auckland ring in the year hours before Europe and the Americas.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🎇</span> Hogmanay in Scotland</h3>
+              <p>Scotland&#x27;s New Year festival has street parties, torchlight processions and first-footing, the custom that the first visitor of the year brings luck.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🍇</span> Twelve grapes at midnight</h3>
+              <p>In Spain and Latin America, people eat one grape with each chime of midnight for twelve months of good luck.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">⚪</span> Wearing white</h3>
+              <p>In Brazil and several other countries, people dress in white for peace and go to the beach to watch the midnight fireworks.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🔔</span> Joya no Kane in Japan</h3>
+              <p>Buddhist temples ring their bells 108 times to clear away worldly desires before the new year begins.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🥂</span> Midnight toast and Auld Lang Syne</h3>
+              <p>At midnight people cheer, toast, hug and sing Auld Lang Syne.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="12-31">
+            <time class="event__date" datetime="12-31"><span class="event__month">Dec</span><span class="event__day">31</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">✍️</span> New Year&#x27;s resolutions</h3>
+              <p>People set goals for the year ahead, like exercising more, saving money or learning something new.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="celebration" data-start="01-01">
+            <time class="event__date" datetime="01-01"><span class="event__month">Jan</span><span class="event__day">1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🌹</span> Rose Parade in Pasadena</h3>
+              <p>Floats covered in flowers and marching bands roll through Pasadena, followed by the Rose Bowl football game.</p>
+            <p class="event__note">The parade moves to Jan 2 when Jan 1 falls on a Sunday.</p>
+              <p class="event__meta"><span class="tag">Celebrations</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="entertainment" data-start="01-01">
+            <time class="event__date" datetime="01-01"><span class="event__month">Jan</span><span class="event__day">1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🎻</span> Vienna New Year&#x27;s Concert</h3>
+              <p>The Vienna Philharmonic plays waltzes and polkas, and the concert is broadcast to millions of people.</p>
+              <p class="event__meta"><span class="tag">TV, sports & fun</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+          <li class="event" data-category="tradition" data-start="01-01">
+            <time class="event__date" datetime="01-01"><span class="event__month">Jan</span><span class="event__day">1</span></time>
+            <article class="event__card">
+              <h3 class="event__title"><span aria-hidden="true">🫘</span> Lucky foods</h3>
+              <p>Black-eyed peas in the southern US, lentils in Italy and Brazil, and other foods are eaten for good luck and prosperity.</p>
+              <p class="event__meta"><span class="tag">Traditions</span><span class="event__status" hidden></span></p>
+            </article>
+          </li>
+        </ol>
+      </section>
+
+      <section class="info">
+        <h2>Plan your own celebration</h2>
+        <p>See how long you have left on the <a href="countdown.html">Christmas countdown</a>, or organize a gift exchange with the free <a href="index.html">Secret Santa generator</a>.</p>
+      </section>
+      <aside class="ad-slot ad-slot--wide" data-ad="wide" aria-label="Advertisement" hidden></aside>
+    </main>
+
+    <aside class="ad-slot ad-slot--side" data-ad="side-right" aria-label="Advertisement" hidden></aside>
+  </div>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="index.html">Secret Santa</a></li>
+        <li><a href="countdown.html">Christmas Countdown</a></li>
+        <li><a href="events.html">December Events</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>Made for the holidays. Draws happen in your browser and are never stored.</p>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/ads-config.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>
